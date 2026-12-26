@@ -9,7 +9,7 @@ import (
 )
 
 type Config struct {
-	URL string `yaml:"url"`
+	URL      string `yaml:"url"`
 	RootPath string `yaml:"rootPath"`
 }
 
@@ -56,8 +56,8 @@ func CreateEkhoesConfig() error {
 	}
 
 	cfg := Config{
-		URL: "https://api.ekhoes.com",
-		RootPath: "/admin",
+		URL:      "https://api.ekhoes.com",
+		RootPath: "/system",
 	}
 
 	data, err := yaml.Marshal(&cfg)
